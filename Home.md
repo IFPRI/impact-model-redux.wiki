@@ -1,6 +1,12 @@
-## Welcome to the impact-model-redux wiki!
+# Welcome to the impact-model-redux wiki!
 
-Create a chart by adding this to the markdown file:
+## Article Creation
+
+TODO
+
+## Chart Creation
+
+Create a chart by adding this to an article markdown file:
 
 ````
 ```chart
@@ -25,7 +31,7 @@ series:
 ```
 ````
 
-The only require fields are `mark` and `encoding`. Note that instead of the word `scenario`, the database is using `_type` for indexing purposes but it can be translated when shown in the webtool.
+The only require fields are `mark` and `encoding`. Note that instead of the word `scenario`, the database is using `_type` for indexing purposes but it can be translated when shown in the webtool. The available options can make this seem intimating but try things out using the [interactive previewer](https://ifpri.github.io/impact-model-redux/#/previewer) and you'll have the hang of it in no time!
 
 Options:
 - `mark`: type of chart. Can be one of `line`, `bar`, `stripe`, `grouped-bar`, or `horizontalBar`
