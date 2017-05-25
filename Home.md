@@ -1,4 +1,4 @@
-Welcome to the impact-model-redux wiki!
+## Welcome to the impact-model-redux wiki!
 
 Create a chart by adding this to the markdown file:
 
@@ -24,6 +24,8 @@ series:
   values: ssp2_gfdl, ssp2_hgem
 ```
 ````
+
+The only require fields are `mark` and `encoding`. Note that instead of the word `scenario`, the database is using `_type` for indexing purposes but it can be translated when shown in the webtool.
 
 Options:
 - `mark`: type of chart. Can be one of `line`, `bar`, `stripe`, `grouped-bar`, or `horizontalBar`
