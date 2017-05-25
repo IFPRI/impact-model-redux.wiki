@@ -16,6 +16,12 @@ encoding:
     field: Val
 fixed:
   commodity: bana
+dropdown:
+  field: region
+  values: fsu-armenia, ssa-burundi
+series:
+  field: _type
+  values: ssp2_gfdl, ssp2_hgem
 ```
 ````
 
@@ -28,11 +34,17 @@ Options:
     - `type`: can be one of `quantitative`, `nominal`, `categorical`, or `ordinal` representing different types of scales.
     - `field`: one of the column headers from the uploaded data (e.g. `commodity`, `region`, `year`, or `Val`)
 - `fixed`: applies a filter to all the information brought down from the database to populate the chart. The property is the field name (e.g. `commodity`, `region`, `year`), the value is the desired value for the given field (e.g. `bana`, `usa`, `2030`). The value can also be a comma-separated list of desired values (e.g. `2030, 2035, 2040`)
-- `dropdown`: adds a dropdown for filtering the chart. Requires two properties `field` and `values. This property can also be named anything beginning with the word `dropdown` (e.g. `dropdownRegion`). This is useful when creating multiple dropdowns for one chart.
+- `dropdown`: adds a dropdown for filtering the chart. Requires two properties `field` and `values`. This property can also be named anything beginning with the word `dropdown` (e.g. `dropdownRegion`). This is useful when creating multiple dropdowns for one chart.
   - `field`: one of the column headers from the uploaded data (e.g. `commodity`, `region`, `year`)
   - `values`: a comma-separated list of desired values for dropdown options (e.g. `2030, 2035, 2040`)
-- `change`: TBD
-
+- `change`: instead of displaying a sum of values, displays the change between two aggregated values. Requires two properties `field` and `values`.
+  - `field`: one of the column headers from the uploaded data (e.g. `commodity`, `region`, `year`)
+  - `values`: a comma-separated list of two values to compare between (e.g. `2015, 2050` or `ssp2_gfdl, ssp2_hgem`)
+  - `type`: (optional) any of `percentage`, `percent`, `%`, or `p` will display percent rather than absolute change.
+- `series`: adds multiple series to a line chart. Requires two properties `field` and `values`.
+  - `field`: one of the column headers from the uploaded data (e.g. `commodity`, `region`, `year`)
+  - `values`: a comma-separated list of desired values for dropdown options (e.g. `ssp2_gfdl, ssp2_hgem`)
+  - `shown`: (optional) a comma-separated list of the above values to display on `stripe` charts
 
 
 Create a map by adding this to the markdown file:
