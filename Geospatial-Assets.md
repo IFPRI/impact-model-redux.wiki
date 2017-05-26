@@ -4,7 +4,7 @@ Map display aggregation is controlled by the file in `app/assets/data/geo/aggreg
 
 The first column, "id", contains the ids for each shape/polygon/country on the map. The following columns, "region", "continent", and "subcontinent" control which values from the database are mapped on to that map area. For example, the China polygon, CHN, corresponds to the IMPACT region EAP-China (China Mainland), the continent Asia, and the subcontinent Eastern Asia.
 
-Note for developers: The file `app/assets/data/aggregate_region.json` can be created from the csv with the following one-liner `perl -p -e 'tr/A-Z/a-z/' raw/aggregate_region.csv | csv2json | jq 'map({(.id): { region, continent, subcontinent}}) | add'`
+Note for developers: The file `app/assets/data/aggregate_region.json` can be created from the csv with the following one-liner `perl -p -e 'tr/A-Z/a-z/' raw/aggregate_region.csv | sed -E "s/ /_/g" | csv2json | jq 'map({(.id): { region, continent, subcontinent}}) | add'`
 
 ### Initial Map Creation
 #### For documentation purposes only. Needed only if you want new boundaries
