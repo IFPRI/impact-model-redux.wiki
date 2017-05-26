@@ -1,10 +1,10 @@
 ### Map Updating
 
-Map display aggregation is controlled by the files in `dist/geo/aggregations`.
+Map display aggregation is controlled by the file in `app/assets/data/geo/aggregation.csv`.
 
-The first column, "id", contains the ids for each shape/polygon/country on the map. The following columns, "region", "continent", and "subcontinent" control which values from the database are mapped on to that map area. For example, the China polygon, CHN, corresponds to the IMPACT region CHM (China Mainland), the continent Asia, and the subcontinent Eastern Asia.
+The first column, "id", contains the ids for each shape/polygon/country on the map. The following columns, "region", "continent", and "subcontinent" control which values from the database are mapped on to that map area. For example, the China polygon, CHN, corresponds to the IMPACT region EAP-China (China Mainland), the continent Asia, and the subcontinent Eastern Asia.
 
-Scenarios will use `default.csv` if no other option is specified. Users can create a new mapping and use that for new scenarios if desired.
+Note for developers: The file ``app/assets/data/aggregate_region.json` can be created from the csv with the following one-liner `perl -p -e 'tr/A-Z/a-z/' raw/aggregate_region.csv | csv2json | jq 'map({(.id): { region, continent, subcontinent}}) | add'`
 
 ### Initial Map Creation
 #### For documentation purposes only. Needed only if you want new boundaries
