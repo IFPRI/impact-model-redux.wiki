@@ -58,8 +58,13 @@ title: Map Title
 dropdown:
   field: impactparameter
   values: qdxagg, qnxagg, yldxagg, areaxagg, pwxagg, qsupxagg
-change: percentage
+change:
+  field: year
+  values: 2015, 2050
+  type: percentage
 fixed:
   commodity: bana
 ```
 ````
+
+Maps support all of the same options as charts except `mark`, `encoding` and `series`
