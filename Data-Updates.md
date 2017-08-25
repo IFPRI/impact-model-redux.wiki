@@ -33,9 +33,9 @@ The console will show the following (or similar based on the file) while running
 
 The created scenario csvs will automatically be moved to the `scenarios/` folder.
 
-Run the next two commands in the command line
+Run the next two commands in the command line where [username] and [password] are those provided for editing the `elasticsearch` cluster.
 
     pip install -r requirements.txt
-    python es_populator.py
+    python es_populator.py [username] [password]
 
 Expect the process to take ~10 minutes per scenario. Once the script is complete, all of the scenarios will be uploaded to the Heroku instance at https://ad21a5a8cb0789e9b73c2142d3c83e43.us-east-1.aws.found.io:9243
