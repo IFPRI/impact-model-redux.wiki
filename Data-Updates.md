@@ -31,7 +31,7 @@ The console will show the following (or similar based on the file) while running
 
 ### Upload to Elasticsearch
 
-Move these scenario csvs to the `scenarios/` folder.
+The created scenario csvs will automatically be moved to the `scenarios/` folder.
 
 Run the next two commands in the command line
 
