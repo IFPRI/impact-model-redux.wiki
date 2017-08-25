@@ -3,7 +3,7 @@
 * [Python](https://www.python.org/) (2.x.x)
 * [Pip](https://pip.pypa.io/en/latest/installing.html#install-pip) (comes with Python 2.7.9)
 * [csvfix](https://code.google.com/p/csvfix/)
-* Add Python and csvfix to your path ([mac](http://hathaway.cc/post/69201163472/how-to-edit-your-path-environment-variables-on-mac), [windows](http://www.computerhope.com/issues/ch000549.htm))
+* Add the Python and csvfix installation directories to your path ([mac](http://hathaway.cc/post/69201163472/how-to-edit-your-path-environment-variables-on-mac), [windows](http://www.computerhope.com/issues/ch000549.htm))
 * Two python scripts from Development Seed: `csv-manipulation.py` & `es_populator.py`
 * Two utility `.csv` files: `aggregation_commodity.csv` & `aggregation_region.csv`
 * One small text file: `requirements.txt`
