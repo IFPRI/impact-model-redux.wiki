@@ -8,6 +8,7 @@
 * Two utility `.csv` files: `aggregation_commodity.csv` & `aggregation_region.csv`
 * One small text file: `requirements.txt`
 * IMPACT Output data prepared in the format described below
+* All of these commands should be run in the `raw` folder of this respository
 
 ### Data Processing
 
