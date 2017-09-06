@@ -30,6 +30,12 @@ The console will show the following (or similar based on the file) while running
 	creating file: SSP2-MIROC.csv
 	creating file: SSP2-NoCC.csv
 
+The processing slightly transforms the data to fit a specific schema:
+- Only the first word of the `impactparameter` is used
+- In all other fields, any space (` `) or dash (`-`) is replaced with an underscore (`_`)
+- All text is converted to lowercase
+- Commodity and region group/aggregate names are added according to `aggregate_commodity.csv` and `aggregate_region.csv`
+
 ### Upload to Elasticsearch
 
 The created scenario csvs will automatically be moved to the `scenarios/` folder.
