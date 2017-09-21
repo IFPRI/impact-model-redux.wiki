@@ -1,19 +1,27 @@
-### Map Updating
+### Translations
 
-Map display aggregation is controlled by the files in `dist/geo/aggregations`.
+Before being displayed on the site, all information stored on the elasticsearch database will be matched (or attempt to be matched) with a translation from the `app/assets/data/translation.csv` file. If a raw value from the left column is found, the value in right column is displayed. This information is fully customizable.
 
-The first column, "id", contains the ids for each shape/polygon/country on the map. The following columns, "region", "continent", and "subcontinent" control which values from the database are mapped on to that map area. For example, the China polygon, CHN, corresponds to the IMPACT region CHM (China Mainland), the continent Asia, and the subcontinent Eastern Asia.
+### Aggregations
+#### Commodity and Region Tree
 
-Scenarios will use `default.csv` if no other option is specified. Users can create a new mapping and use that for new scenarios if desired.
+The same files which are used to creating commodity groups, subcontinents, and continents when uploading the data,
+`raw/aggregation_commodity.csv` and `raw/aggregation_region.csv`, are used to create the dropdown menus on the site.
 
-### Initial Map Creation
-#### For documentation purposes only. Needed only if you want new boundaries
+Column order is important in both files.
 
-1. Download shapefile from Natural Earth: [50m cultural](http://www.naturalearthdata.com/downloads/50m-cultural-vectors/)
-2. Manually edit shapefile to make French Guyana its own polygon (not part of France) and give it the `adm0_a3` code `FGY`
-  1. Use QGIS plugin 'Multipart Split' option: 'split selected multi-part features to a single part'
-  2. Select all the new separate polygons of France, excluding French Guyana, and merge back into one (France)
-3. Save as a GeoJSON
-4. Use Command Line Tool [`topojson`](https://github.com/mbostock/topojson) to simplify and convert to topojson
+##### aggregation_commodity
 
-    `topojson --simplify-proportion 0.2 -o world_sim.topojson --id-property=adm0_a3 -- natural_earth_50m.geojson`
+Two columns:
+- Group: commodity group names
+- Commodity: matches IMPACT commodity names (minus the first letter 'j' or 'c')
+
+##### aggregation_region
+
+Note that "region" is used synonymously with "country" in reference to this data.
+
+Three columns:
+- id: not used for elasticsearch or dropdowns (but needed to match format of geo-aggregations)
+- region: matches IMPACT region name
+- continent: continent for the matching region
+- subcontinent: subcontinent for the matching region
