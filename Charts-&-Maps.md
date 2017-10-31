@@ -31,6 +31,7 @@ Options:
 - `mark`: type of chart. Can be one of `line`, `bar`, `stripe`, `grouped-bar`, or `horizontalBar`
 - `title`: title of the chart. A string
 - `width`: width of the chart. Either a percentage (`50%`) or number of pixels (`100px`) representing the width of the chart. Percentages will work better for responsive/mobile styling.
+- `height`: height of the chart. A number of pixels representing the height of the chart. This parameter is optional.
 - `encoding`: Defines the axes for the chart. requires two properties `x` and `y`
   - `x`/`y`: requires two properties `type` and `field`
     - `type`: can be one of `quantitative`, `nominal`, `categorical`, or `ordinal` representing different types of scales.
