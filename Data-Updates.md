@@ -46,3 +46,13 @@ Run the next two commands in the command line where [username] and [password] ar
     python es_populator.py [username] [password]
 
 Expect the process to take ~10 minutes per scenario. Once the script is complete, all of the scenarios will be uploaded to the Heroku instance at https://ad21a5a8cb0789e9b73c2142d3c83e43.us-east-1.aws.found.io:9243
+
+### Deleting from Elasticsearch
+
+Scenarios can be easily deleted from the cluster using `delete.py`:
+
+    python delete.py --scenario [scenario_name] [username] [password]
+
+or to delete all scenarios:
+   
+    python delete.py --delete-all [username] [password]
