@@ -10,6 +10,8 @@ The same files which are used to creating commodity groups, subcontinents, and c
 
 Column order is important in both files.
 
+Note that because the data is aggregated using the files, the aggregated values should not be uploaded in the raw data.
+
 ##### aggregation_commodity
 
 Two columns:
@@ -25,3 +27,7 @@ Three columns:
 - region: matches IMPACT region name
 - continent: continent for the matching region
 - subcontinent: subcontinent for the matching region
+
+### Copy Editing
+
+All markup is added to the site via [JSX](https://facebook.github.io/jsx/) rather than HTML. As such, the copy for the site is located in various Javascript files found in [views](/app/assets/scripts/views) and [components](/app/assets/scripts/components). As a general rule, `views` contains files for full pages while `components` contains files for smaller portions of pages.
