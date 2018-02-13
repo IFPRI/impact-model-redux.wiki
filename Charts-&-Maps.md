@@ -22,6 +22,7 @@ dropdown:
 series:
   field: _type
   values: ssp2_gfdl, ssp2_hgem
+format: percentage
 ```
 ````
 
@@ -48,6 +49,7 @@ Options:
   - `field`: one of the column headers from the uploaded data (e.g. `commodity`, `region`, `year`)
   - `values`: a comma-separated list of desired values for dropdown options (e.g. `ssp2_gfdl, ssp2_hgem`)
   - `shown`: (optional) a comma-separated list of the above values to display on `stripe` charts
+- `format`: forces the formatting of values. Any of `percentage`, `percent`, `%`, or `p` will display values as percentages. Values will automatically be shown as a percentage if the `change` key has `type` equal to `percentage`, `percent`, `%`, or `p`.
 
 ## Map Creation
 
