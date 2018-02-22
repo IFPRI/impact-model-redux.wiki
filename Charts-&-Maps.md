@@ -51,6 +51,7 @@ Options:
   - `shown`: (optional) a comma-separated list of the above values to display on `stripe` charts
 - `format`: forces the formatting of values. Any of `percentage`, `percent`, `%`, or `p` will display values as percentages. Values will automatically be shown as a percentage if the `change` key has `type` equal to `percentage`, `percent`, `%`, or `p`.
 - `decimals`: forces the formatter to display this number of decimals for all numbers in this graph.
+- `yAxisTitle`: displays a title on the Y Axis
 
 ## Map Creation
 
@@ -71,4 +72,4 @@ fixed:
 ```
 ````
 
-Maps support all of the same options as charts except `mark`, `encoding` and `series`
+Maps support the above options except `mark`, `encoding`, `format`, `yAxisTitle`, and `series`
